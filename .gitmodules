@@ -20,6 +20,9 @@
 [submodule "ResponseScan"]
 	path = ResponseScan
 	url = https://github.com/cran/ResponseScan
+[submodule "SeMiLLa"]
+	path = SeMiLLa
+	url = https://github.com/jventural/semilla
 [submodule "ThesiStats"]
 	path = ThesiStats
 	url = https://github.com/jventural/thesistats
